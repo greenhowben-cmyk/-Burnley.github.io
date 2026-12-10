@@ -20,7 +20,7 @@ last_date = previous["date"]
 
 url = (
     f"https://api.football-data.org/v4/teams/{TEAM_ID}/matches"
-    f"?status=FINISHED&venue=HOME&dateFrom={last_date}"
+    f"?status=FINISHED&venue=HOME&limit=100"
 )
 
 request = urllib.request.Request(
