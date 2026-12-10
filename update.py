@@ -73,3 +73,13 @@ with open(data_file, "w") as f:
 print(f"Checked {len(matches)} home matches")
 print(f"Last recorded home win: {latest['date']}")
 print("Update completed")
+print("\nMATCHES RETURNED BY API:")
+
+for match in matches:
+    print(
+        match["utcDate"][:10],
+        match["homeTeam"]["name"],
+        "vs",
+        match["awayTeam"]["name"],
+        match["score"]["fullTime"]
+    )
